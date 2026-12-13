@@ -1,0 +1,114 @@
+{
+  "scope": "Cleveland + Switzerland + Long Beach VA; Hungary excluded because processed labels are binary only",
+  "n_samples": 626,
+  "n_features": 13,
+  "train_samples": 500,
+  "test_samples": 126,
+  "original_label_counts": {
+    "0": 223,
+    "1": 159,
+    "2": 109,
+    "3": 107,
+    "4": 28
+  },
+  "cv_accuracy_mean": 0.4418563856385639,
+  "cv_accuracy_std": 0.038221059339412757,
+  "cv_f1_macro_mean": 0.32350543689910594,
+  "test_accuracy": 0.4603174603174603,
+  "test_f1_macro": 0.35664437012263095,
+  "labels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "confusion_matrix": [
+    [
+      36,
+      4,
+      1,
+      4,
+      0
+    ],
+    [
+      11,
+      13,
+      3,
+      4,
+      0
+    ],
+    [
+      2,
+      11,
+      5,
+      5,
+      0
+    ],
+    [
+      2,
+      9,
+      6,
+      3,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      3,
+      1
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.7058823529411765,
+      "recall": 0.8,
+      "f1-score": 0.75,
+      "support": 45.0
+    },
+    "1": {
+      "precision": 0.34210526315789475,
+      "recall": 0.41935483870967744,
+      "f1-score": 0.37681159420289856,
+      "support": 31.0
+    },
+    "2": {
+      "precision": 0.3125,
+      "recall": 0.21739130434782608,
+      "f1-score": 0.2564102564102564,
+      "support": 23.0
+    },
+    "3": {
+      "precision": 0.15789473684210525,
+      "recall": 0.14285714285714285,
+      "f1-score": 0.15,
+      "support": 21.0
+    },
+    "4": {
+      "precision": 0.5,
+      "recall": 0.16666666666666666,
+      "f1-score": 0.25,
+      "support": 6.0
+    },
+    "accuracy": 0.4603174603174603,
+    "macro avg": {
+      "precision": 0.4036764705882353,
+      "recall": 0.34925399051626266,
+      "f1-score": 0.35664437012263095,
+      "support": 126.0
+    },
+    "weighted avg": {
+      "precision": 0.4434385596343801,
+      "recall": 0.4603174603174603,
+      "f1-score": 0.44427456601369647,
+      "support": 126.0
+    }
+  },
+  "source_counts": {
+    "Cleveland": 303,
+    "Long Beach VA": 200,
+    "Switzerland": 123
+  },
+  "warning": "Exploratory classification of original dataset labels, not clinical severity stages or diagnosis."
+}

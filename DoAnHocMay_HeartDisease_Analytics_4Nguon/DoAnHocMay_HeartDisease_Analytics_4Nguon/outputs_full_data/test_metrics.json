@@ -1,0 +1,40 @@
+{
+  "selected_model_by_cv_accuracy": "Random Forest",
+  "test_samples": 185,
+  "accuracy": 0.8162162162162162,
+  "precision_class_1": 0.8556701030927835,
+  "recall_class_1": 0.8058252427184466,
+  "f1_class_1": 0.83,
+  "roc_auc": 0.895216670613308,
+  "confusion_matrix": [
+    [
+      68,
+      14
+    ],
+    [
+      20,
+      83
+    ]
+  ],
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "source_counts": {
+    "Cleveland": 303,
+    "Hungary": 294,
+    "Long Beach VA": 200,
+    "Switzerland": 123
+  }
+}

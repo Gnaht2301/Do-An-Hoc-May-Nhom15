@@ -1,0 +1,46 @@
+{
+  "dataset": "Heart Disease – 4 processed sources",
+  "sources": {
+    "Cleveland": "processed.cleveland.data",
+    "Hungary": "processed.hungarian.data",
+    "Switzerland": "processed.switzerland.data",
+    "Long Beach VA": "processed.va.data"
+  },
+  "n_samples": 920,
+  "n_features": 13,
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "target_rule": "target = 0 if num == 0 else 1 if num > 0",
+  "selected_model": "Random Forest",
+  "split": "80/20 StratifiedGroupKFold, stratified by source + target; exact duplicate rows grouped",
+  "preprocessing": {
+    "numeric": "median imputation + StandardScaler + missing indicators",
+    "categorical": "most-frequent imputation + OneHotEncoder + missing indicators",
+    "zero_sentinels": "chol=0 in Switzerland/Long Beach VA and trestbps=0 in Long Beach VA treated as missing"
+  },
+  "excluded_from_model": [
+    "source",
+    "num"
+  ],
+  "saved_models": [
+    "Logistic Regression",
+    "KNN",
+    "SVM",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "caution": "Educational demonstration only; not a medical diagnosis tool."
+}

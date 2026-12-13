@@ -1,0 +1,29 @@
+﻿ma_bn,age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,nhom,ghi_chu
+A01,63,1,4,145,290,1,2,105,1,3.0,2,3,7,A. Hồ sơ nhiều yếu tố nguy cơ,"Nam 63t, đau ngực không triệu chứng, đau khi gắng sức, 3 mạch"
+A02,57,1,4,130,256,0,2,118,1,2.2,2,2,7,A. Hồ sơ nhiều yếu tố nguy cơ,"Nam 57t, ST chênh 2,2, 2 mạch, thal 7"
+A03,66,0,4,160,320,0,2,110,1,2.6,2,2,7,A. Hồ sơ nhiều yếu tố nguy cơ,"Nữ 66t, cholesterol 320, nhịp tim tối đa thấp"
+A04,54,1,4,140,239,0,0,125,1,1.8,2,1,7,A. Hồ sơ nhiều yếu tố nguy cơ,"Nam 54t, 1 mạch, thal 7"
+B01,39,0,3,118,205,0,0,172,0,0.0,1,0,3,B. Hồ sơ ít yếu tố nguy cơ,"Nữ 39t, nhịp tim tối đa cao, không đau khi gắng sức"
+B02,45,1,2,125,215,0,0,170,0,0.2,1,0,3,B. Hồ sơ ít yếu tố nguy cơ,"Nam 45t, đau ngực không điển hình"
+B03,50,0,2,120,240,0,0,160,0,0.6,1,0,3,B. Hồ sơ ít yếu tố nguy cơ,"Nữ 50t, các chỉ số bình thường"
+B04,34,1,1,118,182,0,2,174,0,0.0,1,0,3,B. Hồ sơ ít yếu tố nguy cơ,"Nam 34t, trẻ, nhịp tim tối đa 174"
+C00,55,1,3,130,230,0,0,150,0,0.5,1,0,3,"C. Cùng một người, thêm dần yếu tố",Hồ sơ gốc: nam 55t
+C01,55,1,4,130,230,0,0,150,0,0.5,1,0,3,"C. Cùng một người, thêm dần yếu tố",Đổi cp: 3 → 4 (không triệu chứng)
+C02,55,1,4,130,230,0,0,150,1,0.5,1,0,3,"C. Cùng một người, thêm dần yếu tố",Thêm exang = 1 (đau khi gắng sức)
+C03,55,1,4,130,230,0,0,150,1,2.5,2,0,3,"C. Cùng một người, thêm dần yếu tố","Thêm oldpeak 2,5 và slope 2"
+C04,55,1,4,130,230,0,0,150,1,2.5,2,2,3,"C. Cùng một người, thêm dần yếu tố",Thêm ca = 2 (2 mạch)
+C05,55,1,4,130,230,0,0,150,1,2.5,2,2,7,"C. Cùng một người, thêm dần yếu tố",Thêm thal = 7
+D01,57,1,4,130,256,0,2,118,1,2.2,,,,D. Thiếu dữ liệu như các bệnh viện ngoài Cleveland,"Giống A02 nhưng thiếu slope, ca, thal"
+D02,39,0,3,118,205,0,0,172,0,0.0,,,,D. Thiếu dữ liệu như các bệnh viện ngoài Cleveland,"Giống B01 nhưng thiếu slope, ca, thal"
+D03,45,1,2,125,0,0,0,170,0,0.2,1,,,D. Thiếu dữ liệu như các bệnh viện ngoài Cleveland,"Giống B02, chol = 0 (chưa đo) và thiếu ca, thal"
+D04,60,1,4,140,,,,120,1,,,,,D. Thiếu dữ liệu như các bệnh viện ngoài Cleveland,Chỉ có 6/13 thuộc tính
+F01,65,0,4,135,240,0,0,145,1,1.5,2,0,3,F. Ca ranh giới – các mô hình bất đồng,"Nữ 65t, đau khi gắng sức nhưng ca 0, thal 3"
+F02,48,0,4,135,240,0,0,145,0,1.5,2,0,7,F. Ca ranh giới – các mô hình bất đồng,"Nữ 48t, không đau khi gắng sức nhưng thal 7"
+F03,65,0,2,135,240,0,0,145,1,1.5,1,1,7,F. Ca ranh giới – các mô hình bất đồng,"Nữ 65t, đau ngực không điển hình, 1 mạch, thal 7"
+G01,85,0,4,150,280,0,2,100,1,2.0,2,1,7,G. Ngoài phạm vi mô hình đã học,Nữ 85 tuổi – hợp lệ nhưng lớn hơn tuổi cao nhất khi huấn luyện (77)
+G02,22,1,2,115,175,0,0,210,0,0.0,1,0,3,G. Ngoài phạm vi mô hình đã học,"Nam 22 tuổi, nhịp tim tối đa 210 – vượt mức cao nhất đã học (202)"
+E01,48,Nam,3,128,226,Không,0,158,0,"1,2",1,0,3,E. Lỗi nhập liệu để thử kiểm tra,"Ghi chữ Nam/Không, oldpeak dùng dấu phẩy"
+E02,150,1,5,138,250,0,1,140,0,1.0,2,0,3,E. Lỗi nhập liệu để thử kiểm tra,"cp = 5 (không tồn tại), tuổi 150"
+E03,52,0,4,135,abc,0,0,138,1,1.4,2,1,4,E. Lỗi nhập liệu để thử kiểm tra,"chol nhập chữ, thal = 4 (không tồn tại)"
+E04,,,,,,,,,,,,,,E. Lỗi nhập liệu để thử kiểm tra,Dòng trống hoàn toàn
+E05,45,1,2,125,215,0,0,170,0,0.2,1,0,3,E. Lỗi nhập liệu để thử kiểm tra,Nhập trùng hệt ca B02
